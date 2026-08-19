@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  /* ─── Brand Colors ─────────────────────────────────────────── */
+  --primary-color:   #1E3A8A;   /* Lakeside Indigo  */
+  --secondary-color: #B59410;   /* Kanyamedha Gold  */
+  --tertiary-color:  #6B7280;   /* Slate Grey       */
+  --bg-color:        #F8FAFC;   /* Alabaster White  */
+  --accent-color:    #2DD4BF;   /* Sky Teal         */
+  --surface-color:   #FFFFFF;
+  --text-dark:       #0F172A;
+
+  /* ─── Derived / Tinted Palette ─────────────────────────────── */
+  --primary-light:   #2D4FB5;
+  --primary-dark:    #162B6B;
+  --primary-10:      rgba(30, 58, 138, 0.08);
+  --primary-20:      rgba(30, 58, 138, 0.18);
+  --secondary-light: #D4AE18;
+  --secondary-dark:  #8C710C;
+  --secondary-10:    rgba(181, 148, 16, 0.10);
+  --accent-dark:     #1FB0A0;
+  --accent-10:       rgba(45, 212, 191, 0.12);
+  --text-muted:      #94A3B8;
+  --text-body:       #334155;
+  --border-subtle:   #E2E8F0;
+  --border-medium:   #CBD5E1;
+  --overlay-dark:    rgba(15, 23, 42, 0.62);
+  --overlay-medium:  rgba(15, 23, 42, 0.42);
+
+  /* ─── Typography ────────────────────────────────────────────── */
+  --font-display:  'Cinzel', 'Playfair Display', serif;
+  --font-heading:  'Playfair Display', serif;
+  --font-body:     'Inter', system-ui, sans-serif;
+
+  /* Type Scale (clamp-based fluid sizing) */
+  --text-xs:   0.75rem;
+  --text-sm:   0.875rem;
+  --text-base: 1rem;
+  --text-md:   1.125rem;
+  --text-lg:   1.25rem;
+  --text-xl:   1.5rem;
+  --text-2xl:  clamp(1.75rem, 3vw, 2.25rem);
+  --text-3xl:  clamp(2rem,    4vw, 3rem);
+  --text-4xl:  clamp(2.5rem,  5vw, 4rem);
+  --text-hero: clamp(3rem,    7vw, 5.5rem);
+
+  /* ─── Spacing ───────────────────────────────────────────────── */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* ─── Layout ────────────────────────────────────────────────── */
+  --container-max:  1200px;
+  --container-wide: 1400px;
+  --container-sm:   720px;
+  --section-pad-y:  clamp(3.5rem, 8vw, 7rem);
+
+  /* ─── Effects ───────────────────────────────────────────────── */
+  --border-radius:    8px;
+  --border-radius-sm: 4px;
+  --border-radius-lg: 16px;
+  --border-radius-xl: 24px;
+  --border-radius-full: 9999px;
+
+  --box-shadow:     0 10px 25px -5px rgba(0, 0, 0, 0.08);
+  --shadow-sm:      0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md:      0 8px 24px rgba(0, 0, 0, 0.10);
+  --shadow-lg:      0 20px 48px rgba(0, 0, 0, 0.14);
+  --shadow-gold:    0 8px 32px rgba(181, 148, 16, 0.22);
+  --shadow-inset:   inset 0 2px 8px rgba(0, 0, 0, 0.08);
+
+  --transition-smooth: all 0.3s ease-in-out;
+  --transition-fast:   all 0.18s ease-in-out;
+  --transition-slow:   all 0.5s ease-in-out;
+
+  /* ─── Z-index Scale ─────────────────────────────────────────── */
+  --z-base:    1;
+  --z-raised:  10;
+  --z-overlay: 100;
+  --z-modal:   1000;
+  --z-toast:   2000;
+  --z-nav:     500;
+}
